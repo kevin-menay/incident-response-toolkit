@@ -1,0 +1,35 @@
+{
+  "_comment": "Sample IOC list for IRT testing. Replace with real threat intelligence.",
+  "hashes": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "aabbccddeeff00112233445566778899aabbccddeeff001122334455667788990"
+  ],
+  "ips": [
+    "185.220.101.1",
+    "45.142.212.100",
+    "194.165.16.77"
+  ],
+  "domains": [
+    "malicious-c2.example.com",
+    "update-service.xyz",
+    "analytics-cdn.io"
+  ],
+  "file_paths": [
+    "/tmp/.hidden",
+    "/tmp/.x11",
+    "/dev/shm/.bash",
+    "/var/tmp/.system",
+    "/etc/cron.d/.update"
+  ],
+  "process_names": [
+    "xmrig",
+    "cryptominer",
+    "minerd",
+    "kworkerd",
+    "sysupdate"
+  ],
+  "registry_keys": [
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\SystemUpdate",
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\WinHelper"
+  ]
+}
